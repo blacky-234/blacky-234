@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋, I'm Blacky
 
-<!--
-**blacky-234/blacky-234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧑‍💻 About Me
+- 🐍 Python Developer
+- 🌐 Django & Flask | REST APIs
+- 🐧 Linux & Docker enthusiast
+- 🔐 Interested in Cybersecurity
+- 🌱 Currently learning DevOps & Security practices
 
-Here are some ideas to get you started:
+## 🤝 Open Source Collaboration
+I am interested in:
+- Contributing to **open source projects**
+- Fixing bugs & improving documentation
+- Building secure and scalable backend systems
+- Learning from real-world collaborative projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m always open to collaborating and learning from the community 🚀
+
+## 🛠️ Tech Stack
+- **Languages:** Python
+- **Frameworks:** Django, Flask
+- **Backend:** REST APIs
+- **Tools:** Docker, Git, Linux
+- **Interests:** Cybersecurity, DevOps
+
+## 📫 Connect with Me
+- GitHub: [https://github.com/blacky-234](https://github.com/blacky-234)
+
+⭐ Feel free to explore my repositories and collaborate!
