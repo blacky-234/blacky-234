@@ -2,7 +2,7 @@
 
 ## 🧑‍💻 About Me
 - 🐍 Python Developer
-- 🌐 Django & Flask | REST APIs
+- 🌐 Django & Flask & FASTAPI | REST APIs
 - 🐧 Linux & Docker enthusiast
 - 🔐 Interested in Cybersecurity
 - 🌱 Currently learning DevOps & Security practices
@@ -17,9 +17,9 @@ I am interested in:
 I’m always open to collaborating and learning from the community 🚀
 
 ## 🛠️ Tech Stack
-- **Languages:** Python
-- **Frameworks:** Django, Flask
-- **Backend:** REST APIs
+- **Languages:** Python, BASH
+- **Frontend:** HTML,CSS,JS,REACT
+- **Frameworks:** Django, Flask, FASTAPI
 - **Tools:** Docker, Git, Linux
 - **Interests:** Cybersecurity, DevOps
 
